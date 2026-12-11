@@ -1,0 +1,299 @@
+Date: 29/10
+BPM: 82
+Stress theoretical: 39
+Stress subjective: 2/5
+Sleep quality: 84
+Mental feeling: Active
+Physical feeling: Active
+Algorithms: NO
+Music: YES
+
+Date: 30/10
+BPM: 84
+Stress theoretical: 36
+Stress subjective: 1/5
+Sleep quality: 72
+Mental feeling: Tired
+Physical feeling: Tired
+Algorithms: YES
+Music: YES
+
+Date: 1/11
+BPM: 84
+Stress theoretical: 29
+Stress subjective: 2/5
+Sleep quality: 67
+Mental feeling: Tired
+Physical feeling: Calm
+Algorithms: NO
+Music: YES
+
+Date: 2/11
+BPM: 90
+Stress theoretical: 37
+Stress subjective: 3/5
+Sleep quality: 78
+Mental feeling: Active
+Physical feeling: Active
+Algorithms: NO
+Music: YES
+
+Date: 4/11
+BPM: 75
+Stress theoretical:
+Stress subjective: 1/5
+Sleep quality: 70
+Mental feeling: Calm
+Physical feeling: Calm
+Algorithms: NO
+Music: YES
+
+Date: 5/11
+BPM: 90
+Stress theoretical:
+Stress subjective: 0/5
+Sleep quality: 87
+Mental feeling: Active
+Physical feeling: Active
+Algorithms: NO
+Music: YES
+
+Date: 6/11
+BPM: 97
+Stress theoretical:
+Stress subjective: 3/5
+Sleep quality: 87
+Mental feeling: Active
+Physical feeling: Calm
+Algorithms: NO
+Music: YES
+
+Date: 7/11
+BPM: 97
+Stress theoretical:
+Stress subjective: 1/5
+Sleep quality: 87
+Mental feeling: Active
+Physical feeling: Active
+Algorithms: NO
+Music: YES
+
+Date: 8/11
+BPM: 76
+Stress theoretical:
+Stress subjective: 0/5
+Sleep quality: 70
+Mental feeling: Active
+Physical feeling: Calm
+Algorithms: YES
+Music: YES
+
+Date: 9/11
+BPM: 75
+Stress theoretical:
+Stress subjective: 4/5
+Sleep quality: 82
+Mental feeling: Active
+Physical feeling: Active
+Algorithms: YES
+Music: YES
+
+Date: 10/11
+BPM: 77
+Stress theoretical:
+Stress subjective: 3/5
+Sleep quality: 82
+Mental feeling: Tired
+Physical feeling: Calm
+Algorithms: YES
+Music: NO
+
+Date: 11/11
+BPM: 70
+Stress theoretical:
+Stress subjective: 1/5
+Sleep quality: 83
+Mental feeling: Tired
+Physical feeling: Calm
+Algorithms: YES
+Music: YES
+
+Date: 13/11
+BPM: 77
+Stress theoretical: 36
+Stress subjective: 3/5
+Sleep quality: 77
+Mental feeling: Calm
+Physical feeling: Calm
+Algorithms: NO
+Music: NO
+
+Date: 14/11
+BPM: 75
+Stress theoretical: 37
+Stress subjective: 1/5
+Sleep quality: 60
+Mental feeling: Active
+Physical feeling: Calm
+Algorithms: NO
+Music: YES
+
+Date: 15/11
+BPM: 83
+Stress theoretical: 25
+Stress subjective: 0/5
+Sleep quality: 64
+Mental feeling: Tired
+Physical feeling: Calm
+Algorithms: NO
+Music: NO
+
+Date: 17/11
+BPM: 82
+Stress theoretical: 37
+Stress subjective: 2/5
+Sleep quality: 79
+Mental feeling: Active
+Physical feeling: Tired
+Algorithms: NO
+Music: YES
+
+Date: 18/11
+BPM: 82
+Stress theoretical: 41
+Stress subjective: 1/5
+Sleep quality: 72
+Mental feeling: Active
+Physical feeling: Calm
+Algorithms: YES
+Music: YES
+
+Date: 19/11
+BPM: 95
+Stress theoretical: 34
+Stress subjective: 5/5
+Sleep quality: 68
+Mental feeling: Tired
+Physical feeling: Active
+Algorithms: YES
+Music: YES
+
+Date: 20/11
+BPM: 64
+Stress theoretical: 42
+Stress subjective: 1/5
+Sleep quality: 53
+Mental feeling: Tired
+Physical feeling: Tired
+Algorithms: YES
+Music: YES
+
+Date: 21/11
+BPM: 90
+Stress theoretical: 35
+Stress subjective: 1/5
+Sleep quality: 76
+Mental feeling: Active
+Physical feeling: Active
+Algorithms: YES
+Music: NO
+
+Date: 22/11
+BPM: 94
+Stress theoretical: 42
+Stress subjective: 2/5
+Sleep quality: 73
+Mental feeling: Tired
+Physical feeling: Tired
+Algorithms: YES
+Music: NO
+
+Date: 23/11
+BPM: 75
+Stress theoretical: 36
+Stress subjective: 5/5
+Sleep quality: 80
+Mental feeling: Active
+Physical feeling: Active
+Algorithms: YES
+Music: YES
+
+Date: 24/11
+BPM: 90
+Stress theoretical: 35
+Stress subjective: 4/5
+Sleep quality: 74
+Mental feeling: Active
+Physical feeling: Active
+Algorithms: YES
+Music: YES
+
+Date: 25/11
+BPM: 83
+Stress theoretical: 34
+Stress subjective: 2/5
+Sleep quality: 68
+Mental feeling: Calm
+Physical feeling: Calm
+Algorithms: YES
+Music: YES
+
+Date: 28/11
+BPM: 76
+Stress theoretical: 36
+Stress subjective: 2/5
+Sleep quality: 78
+Mental feeling: Active
+Physical feeling: Active
+Algorithms: NO
+Music: YES
+
+Date: 29/11
+BPM: 91
+Stress theoretical: 34
+Stress subjective: 3/5
+Sleep quality: 77
+Mental feeling: Active
+Physical feeling: Active
+Algorithms: NO
+Music: YES
+
+Date: 30/11
+BPM: 85
+Stress theoretical: 36
+Stress subjective: 2/5
+Sleep quality: 81
+Mental feeling: Active
+Physical feeling: Calm
+Algorithms: NO
+Music: YES
+
+Date: 1/12
+BPM: 91
+Stress theoretical: 36
+Stress subjective: 3/5
+Sleep quality: 81
+Mental feeling: Tired
+Physical feeling: Calm
+Algorithms: NO
+Music: YES
+
+Date: 2/12
+BPM: 77
+Stress theoretical: 35
+Stress subjective: 2/5
+Sleep quality: 85
+Mental feeling: Calm
+Physical feeling: Calm
+Algorithms: NO
+Music: NO
+
+Date: 3/12
+BPM: 78
+Stress theoretical: 38
+Stress subjective: 3/5
+Sleep quality: 57
+Mental feeling: Tired
+Physical feeling: Tired
+Algorithms: NO
+Music: YES
